@@ -1,0 +1,2 @@
+Welcome to the MvcTest wiki!
+你好啊，这里是mvctest的wiki！我在做测试，初次使用，请多多指教！
